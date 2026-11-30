@@ -10,7 +10,7 @@ Styles mirror the reference video's caption language:
   gc - huge cyan Montserrat Black (venue / company names)
   gg - huge orange->yellow gradient Montserrat Black (places, dates, times)
 """
-import html, pathlib
+import html, pathlib, re, sys
 
 GROUPS = [
     (0.15, 0.95, [("ey", "Namaskara!", 0.15)]),
@@ -36,11 +36,23 @@ GROUPS = [
 # "Ritz-Carlton" (source 2.70-3.2667 s) was cut out of the footage, so every
 # time after the cut is shifted earlier by its length. Times above are in
 # source-footage seconds; shift() maps them onto the edited timeline.
-CUT_IN, CUT_OUT = 2.70, 3.266667
+#
+# Two edits of the same take ("python3 tools/build_captions.py a|b"):
+#   a: cut 2.70 -> 3.2667 s (keeps a faint "-ton" before "Bengaluru")
+#   b: cut 2.71 -> 3.4567 s audio / 2.70 -> 3.4667 s video, 20 ms crossfade;
+#      the joined "in Bengaluru" with no remnant of "Carlton"
+OPTIONS = {
+    "a": dict(cut=(2.70, 3.266667), footage="assets/video/roadshow-edit.mp4"),
+    "b": dict(cut=(2.70, 3.466667), footage="assets/video/roadshow-edit-b.mp4"),
+}
+OPTION = sys.argv[1] if len(sys.argv) > 1 else "b"
+CUT_IN, CUT_OUT = OPTIONS[OPTION]["cut"]
 def shift(t):
-    return t - (CUT_OUT - CUT_IN) if t >= CUT_OUT else t
+    if t >= CUT_OUT:
+        return t - (CUT_OUT - CUT_IN)
+    return CUT_IN if t >= CUT_IN else t
 GROUPS = [(shift(s0), shift(e0), [(st, tx, shift(t)) for st, tx, t in ln], *o) for s0, e0, ln, *o in GROUPS]
-DURATION = 28.90
+DURATION = round(29.466667 - (CUT_OUT - CUT_IN), 2)
 
 groups_html, lines_js = [], []
 for gi, (start, end, lines, *opt) in enumerate(GROUPS):
@@ -136,3 +148,16 @@ out = pathlib.Path(__file__).resolve().parent.parent / "compositions" / "caption
 out.parent.mkdir(exist_ok=True)
 out.write_text(doc)
 print("wrote", out, len(GROUPS), "groups")
+
+# Keep index.html in step with the chosen edit.
+idx = pathlib.Path(__file__).resolve().parent.parent / "index.html"
+h = idx.read_text()
+bng_end = GROUPS[2][1]
+h = re.sub(r'src="assets/video/roadshow-edit[^"]*"', f'src="{OPTIONS[OPTION]["footage"]}"', h)
+h = re.sub(r'data-duration="2[89]\.\d+"', f'data-duration="{DURATION:.2f}"', h)
+h = re.sub(r'(id="bangalore"[\s\S]*?data-duration=")[\d.]+', lambda m: m.group(1) + f"{bng_end - 2.05:.2f}", h)
+h = re.sub(r'(id="dubai"[\s\S]*?data-start=")[\d.]+', lambda m: m.group(1) + f"{shift(16.20):.2f}", h)
+h = re.sub(r'duration: [\d.]+, ease: "power1.inOut" \}, 2\.05\)', f'duration: {bng_end - 2.05:.2f}, ease: "power1.inOut" }}, 2.05)', h)
+h = re.sub(r'tl\.set\(\{\}, \{\}, [\d.]+\);', f"tl.set({{}}, {{}}, {DURATION});", h)
+idx.write_text(h)
+print("option", OPTION, "duration", DURATION, "bangalore", 2.05, "->", round(bng_end, 3), "dubai", round(shift(16.20), 3))
