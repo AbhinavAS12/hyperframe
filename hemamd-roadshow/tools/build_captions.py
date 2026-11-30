@@ -15,7 +15,7 @@ import html, pathlib
 GROUPS = [
     (0.15, 0.95, [("ey", "Namaskara!", 0.15)]),
     (0.95, 2.05, [("s", "Nanu", 0.95), ("ec", "Hemant", 1.29)]),
-    (2.10, 4.04, [("s", "I will be at the", 2.10), ("gc", "Ritz-Carlton", 2.61), ("gg", "BENGALURU", 3.46)], "mid"),
+    (2.10, 4.04, [("s", "I will be in", 2.10), ("gg", "BENGALURU", 3.46)], "mid"),
     (4.04, 6.40, [("s", "on", 4.04), ("gg", "12th & 13th", 4.08), ("ec", "December", 5.38)]),
     (6.40, 7.56, [("s", "from", 6.40), ("gg", "10 AM – 8 PM", 6.54)]),
     (7.56, 9.60, [("s", "and I would love to", 7.56), ("ec", "catch up", 8.95)]),
@@ -33,7 +33,14 @@ GROUPS = [
     (27.22, 29.40, [("s", "it would be great to", 27.22), ("ec", "catch up with you!", 28.06)]),
 ]
 
-DURATION = 29.46
+# "Ritz-Carlton" (source 2.70-3.2667 s) was cut out of the footage, so every
+# time after the cut is shifted earlier by its length. Times above are in
+# source-footage seconds; shift() maps them onto the edited timeline.
+CUT_IN, CUT_OUT = 2.70, 3.266667
+def shift(t):
+    return t - (CUT_OUT - CUT_IN) if t >= CUT_OUT else t
+GROUPS = [(shift(s0), shift(e0), [(st, tx, shift(t)) for st, tx, t in ln], *o) for s0, e0, ln, *o in GROUPS]
+DURATION = 28.90
 
 groups_html, lines_js = [], []
 for gi, (start, end, lines, *opt) in enumerate(GROUPS):

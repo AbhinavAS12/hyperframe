@@ -1,542 +1,524 @@
 [
   {
-    "text": "Namaskara,",
-    "start": 0,
-    "end": 0.89,
+    "text": "Namaskar,",
+    "start": 0.28,
+    "end": 0.93,
     "id": "w0"
   },
   {
-    "text": "Nannu",
-    "start": 0.89,
-    "end": 1.29,
+    "text": "I",
+    "start": 0.94,
+    "end": 0.95,
     "id": "w1"
   },
   {
-    "text": "Hemantra,",
-    "start": 1.29,
-    "end": 2.1,
+    "text": "will",
+    "start": 1.06,
+    "end": 1.41,
     "id": "w2"
   },
   {
-    "text": "I",
-    "start": 2.1,
-    "end": 2.23,
+    "text": "be",
+    "start": 1.41,
+    "end": 1.6,
     "id": "w3"
   },
   {
-    "text": "will",
-    "start": 2.23,
-    "end": 2.39,
+    "text": "in",
+    "start": 1.6,
+    "end": 1.79,
     "id": "w4"
   },
   {
-    "text": "be",
-    "start": 2.39,
-    "end": 2.5,
+    "text": "Bangalore",
+    "start": 1.79,
+    "end": 2.64,
     "id": "w5"
   },
   {
-    "text": "in",
-    "start": 2.5,
-    "end": 2.61,
+    "text": "on",
+    "start": 2.64,
+    "end": 2.83,
     "id": "w6"
   },
   {
-    "text": "Ritz-Carlton,",
-    "start": 2.61,
-    "end": 3.46,
+    "text": "12th",
+    "start": 2.83,
+    "end": 3.59,
     "id": "w7"
   },
   {
-    "text": "Bengaluru",
-    "start": 3.46,
-    "end": 3.91,
+    "text": "and",
+    "start": 3.59,
+    "end": 3.87,
     "id": "w8"
   },
   {
-    "text": "on",
-    "start": 4.04,
-    "end": 4.08,
+    "text": "13th",
+    "start": 3.87,
+    "end": 4.63,
     "id": "w9"
   },
   {
-    "text": "12th",
-    "start": 4.08,
-    "end": 4.58,
+    "text": "of",
+    "start": 4.63,
+    "end": 4.8,
     "id": "w10"
   },
   {
-    "text": "and",
-    "start": 4.58,
-    "end": 4.77,
+    "text": "December",
+    "start": 4.85,
+    "end": 5.58,
     "id": "w11"
   },
   {
-    "text": "13th",
-    "start": 4.77,
-    "end": 5.27,
+    "text": "from",
+    "start": 5.58,
+    "end": 5.96,
     "id": "w12"
   },
   {
-    "text": "of",
-    "start": 5.27,
-    "end": 5.38,
+    "text": "10am",
+    "start": 5.96,
+    "end": 6.72,
     "id": "w13"
   },
   {
-    "text": "December",
-    "start": 5.38,
-    "end": 5.89,
+    "text": "to",
+    "start": 6.72,
+    "end": 6.91,
     "id": "w14"
   },
   {
-    "text": "from",
-    "start": 5.89,
-    "end": 6.18,
+    "text": "8pm",
+    "start": 6.91,
+    "end": 7.19,
     "id": "w15"
   },
   {
-    "text": "10",
-    "start": 6.54,
-    "end": 6.74,
+    "text": "and",
+    "start": 7.76,
+    "end": 7.92,
     "id": "w16"
   },
   {
-    "text": "am",
-    "start": 6.74,
-    "end": 6.92,
+    "text": "I",
+    "start": 7.92,
+    "end": 7.97,
     "id": "w17"
   },
   {
-    "text": "to",
-    "start": 6.92,
-    "end": 7.1,
+    "text": "would",
+    "start": 7.97,
+    "end": 8.22,
     "id": "w18"
   },
   {
-    "text": "8",
-    "start": 7.1,
-    "end": 7.38,
+    "text": "love",
+    "start": 8.22,
+    "end": 8.58,
     "id": "w19"
   },
   {
-    "text": "pm",
-    "start": 7.38,
-    "end": 7.56,
+    "text": "to",
+    "start": 8.58,
+    "end": 8.71,
     "id": "w20"
   },
   {
-    "text": "and",
-    "start": 7.56,
-    "end": 7.84,
+    "text": "catch",
+    "start": 8.71,
+    "end": 9.12,
     "id": "w21"
   },
   {
-    "text": "I",
-    "start": 7.84,
-    "end": 7.88,
+    "text": "up",
+    "start": 9.12,
+    "end": 9.15,
     "id": "w22"
   },
   {
-    "text": "would",
-    "start": 7.93,
-    "end": 8.07,
+    "text": "with",
+    "start": 9.28,
+    "end": 9.61,
     "id": "w23"
   },
   {
-    "text": "love",
-    "start": 8.41,
-    "end": 8.77,
+    "text": "you",
+    "start": 9.61,
+    "end": 9.86,
     "id": "w24"
   },
   {
-    "text": "to",
-    "start": 8.77,
-    "end": 8.95,
+    "text": "over",
+    "start": 9.86,
+    "end": 10.1,
     "id": "w25"
   },
   {
-    "text": "catch",
-    "start": 8.95,
-    "end": 9.41,
+    "text": "a",
+    "start": 10.1,
+    "end": 10.45,
     "id": "w26"
   },
   {
-    "text": "up",
-    "start": 9.45,
-    "end": 9.6,
+    "text": "tea",
+    "start": 10.45,
+    "end": 10.52,
     "id": "w27"
   },
   {
-    "text": "with",
-    "start": 9.6,
-    "end": 9.97,
+    "text": "or",
+    "start": 10.52,
+    "end": 10.68,
     "id": "w28"
   },
   {
-    "text": "you",
-    "start": 9.97,
-    "end": 10.25,
+    "text": "coffee.",
+    "start": 10.68,
+    "end": 11.34,
     "id": "w29"
   },
   {
-    "text": "over",
-    "start": 10.25,
-    "end": 10.49,
+    "text": "We",
+    "start": 11.34,
+    "end": 11.47,
     "id": "w30"
   },
   {
-    "text": "a",
-    "start": 10.62,
-    "end": 10.71,
+    "text": "can",
+    "start": 11.47,
+    "end": 11.7,
     "id": "w31"
   },
   {
-    "text": "tea",
-    "start": 10.71,
-    "end": 10.99,
+    "text": "have",
+    "start": 11.7,
+    "end": 11.93,
     "id": "w32"
   },
   {
-    "text": "or",
-    "start": 10.99,
-    "end": 11.17,
+    "text": "a",
+    "start": 11.93,
+    "end": 12.01,
     "id": "w33"
   },
   {
-    "text": "coffee.",
-    "start": 11.17,
-    "end": 11.94,
+    "text": "private,",
+    "start": 12.01,
+    "end": 12.58,
     "id": "w34"
   },
   {
-    "text": "We",
-    "start": 11.94,
-    "end": 12.06,
+    "text": "no",
+    "start": 12.58,
+    "end": 12.71,
     "id": "w35"
   },
   {
-    "text": "can",
-    "start": 12.06,
-    "end": 12.3,
+    "text": "pressure",
+    "start": 12.71,
+    "end": 13.2,
     "id": "w36"
   },
   {
-    "text": "have",
-    "start": 12.3,
-    "end": 12.48,
+    "text": "one",
+    "start": 13.2,
+    "end": 13.385,
     "id": "w37"
   },
   {
-    "text": "a",
-    "start": 12.48,
-    "end": 12.52,
+    "text": "on",
+    "start": 13.385,
+    "end": 13.57,
     "id": "w38"
   },
   {
-    "text": "private,",
-    "start": 12.61,
-    "end": 13.09,
+    "text": "one",
+    "start": 13.57,
+    "end": 13.77,
     "id": "w39"
   },
   {
-    "text": "no",
-    "start": 13.09,
-    "end": 13.21,
+    "text": "discussion",
+    "start": 13.77,
+    "end": 14.43,
     "id": "w40"
   },
   {
-    "text": "pressure",
-    "start": 13.21,
-    "end": 13.69,
+    "text": "about",
+    "start": 14.43,
+    "end": 14.67,
     "id": "w41"
   },
   {
-    "text": "one-on-one",
-    "start": 13.69,
-    "end": 14.3,
+    "text": "your",
+    "start": 14.8,
+    "end": 15.02,
     "id": "w42"
   },
   {
-    "text": "discussion",
-    "start": 14.3,
-    "end": 14.85,
+    "text": "UAE",
+    "start": 15.02,
+    "end": 15.22,
     "id": "w43"
   },
   {
-    "text": "about",
-    "start": 14.99,
-    "end": 15.23,
+    "text": "portfolio",
+    "start": 15.22,
+    "end": 15.82,
     "id": "w44"
   },
   {
-    "text": "your",
-    "start": 15.23,
-    "end": 15.47,
+    "text": "and",
+    "start": 15.82,
+    "end": 16.08,
     "id": "w45"
   },
   {
-    "text": "UAE",
-    "start": 15.47,
-    "end": 15.65,
+    "text": "business",
+    "start": 16.44,
+    "end": 16.63,
     "id": "w46"
   },
   {
-    "text": "portfolio",
-    "start": 15.65,
-    "end": 16.19,
+    "text": "setup",
+    "start": 16.63,
+    "end": 16.97,
     "id": "w47"
   },
   {
-    "text": "and",
-    "start": 16.2,
-    "end": 16.25,
+    "text": "opportunities",
+    "start": 16.97,
+    "end": 17.86,
     "id": "w48"
   },
   {
-    "text": "business",
-    "start": 16.38,
-    "end": 16.98,
+    "text": "in",
+    "start": 17.86,
+    "end": 17.96,
     "id": "w49"
   },
   {
-    "text": "setup",
-    "start": 16.98,
-    "end": 17.34,
+    "text": "Dubai",
+    "start": 18.31,
+    "end": 18.33,
     "id": "w50"
   },
   {
-    "text": "opportunities",
-    "start": 17.34,
-    "end": 18.25,
+    "text": "and",
+    "start": 18.33,
+    "end": 18.53,
     "id": "w51"
   },
   {
-    "text": "in",
-    "start": 18.25,
-    "end": 18.39,
+    "text": "what",
+    "start": 18.53,
+    "end": 18.8,
     "id": "w52"
   },
   {
-    "text": "Dubai",
-    "start": 18.39,
-    "end": 18.73,
+    "text": "to",
+    "start": 18.8,
+    "end": 18.93,
     "id": "w53"
   },
   {
-    "text": "and",
-    "start": 18.73,
-    "end": 18.87,
+    "text": "expect",
+    "start": 18.93,
+    "end": 19.34,
     "id": "w54"
   },
   {
-    "text": "what",
-    "start": 19.21,
-    "end": 19.23,
+    "text": "in",
+    "start": 19.34,
+    "end": 19.41,
     "id": "w55"
   },
   {
-    "text": "to",
-    "start": 19.23,
-    "end": 19.37,
+    "text": "2027,",
+    "start": 19.54,
+    "end": 20.38,
     "id": "w56"
   },
   {
-    "text": "expect",
-    "start": 19.37,
-    "end": 19.79,
+    "text": "whether",
+    "start": 20.47,
+    "end": 20.88,
     "id": "w57"
   },
   {
-    "text": "in",
-    "start": 19.79,
-    "end": 19.89,
+    "text": "it",
+    "start": 20.94,
+    "end": 21.03,
     "id": "w58"
   },
   {
-    "text": "2027,",
-    "start": 20.03,
-    "end": 20.89,
+    "text": "makes",
+    "start": 21.03,
+    "end": 21.37,
     "id": "w59"
   },
   {
-    "text": "whether",
-    "start": 21.02,
-    "end": 21.29,
+    "text": "sense",
+    "start": 21.37,
+    "end": 21.76,
     "id": "w60"
   },
   {
-    "text": "it",
-    "start": 21.42,
-    "end": 21.54,
+    "text": "to",
+    "start": 21.82,
+    "end": 22.01,
     "id": "w61"
   },
   {
-    "text": "makes",
-    "start": 21.54,
-    "end": 21.86,
+    "text": "exit",
+    "start": 22.18,
+    "end": 22.4,
     "id": "w62"
   },
   {
-    "text": "sense",
-    "start": 21.95,
-    "end": 22.24,
+    "text": "or",
+    "start": 22.4,
+    "end": 22.59,
     "id": "w63"
   },
   {
-    "text": "to",
-    "start": 22.24,
-    "end": 22.48,
+    "text": "double",
+    "start": 22.59,
+    "end": 23.17,
     "id": "w64"
   },
   {
-    "text": "exit",
-    "start": 22.48,
-    "end": 22.88,
+    "text": "down.",
+    "start": 23.17,
+    "end": 23.71,
     "id": "w65"
   },
   {
-    "text": "or",
-    "start": 23.06,
-    "end": 23.16,
+    "text": "Let",
+    "start": 23.88,
+    "end": 24.06,
     "id": "w66"
   },
   {
-    "text": "double",
-    "start": 23.52,
-    "end": 23.76,
+    "text": "me",
+    "start": 24.06,
+    "end": 24.24,
     "id": "w67"
   },
   {
-    "text": "down.",
-    "start": 23.83,
-    "end": 24.46,
+    "text": "know",
+    "start": 24.24,
+    "end": 24.42,
     "id": "w68"
   },
   {
-    "text": "Let",
-    "start": 24.46,
-    "end": 24.64,
+    "text": "what",
+    "start": 24.42,
+    "end": 24.66,
     "id": "w69"
   },
   {
-    "text": "me",
-    "start": 24.64,
-    "end": 24.82,
+    "text": "time",
+    "start": 24.66,
+    "end": 24.81,
     "id": "w70"
   },
   {
-    "text": "know",
-    "start": 24.82,
-    "end": 25,
+    "text": "suits",
+    "start": 24.94,
+    "end": 25.2,
     "id": "w71"
   },
   {
-    "text": "what",
-    "start": 25,
-    "end": 25.24,
+    "text": "you",
+    "start": 25.2,
+    "end": 25.38,
     "id": "w72"
   },
   {
-    "text": "time",
-    "start": 25.24,
-    "end": 25.39,
+    "text": "and",
+    "start": 25.38,
+    "end": 25.56,
     "id": "w73"
   },
   {
-    "text": "suits",
-    "start": 25.52,
-    "end": 25.78,
+    "text": "I'll",
+    "start": 25.56,
+    "end": 25.76,
     "id": "w74"
   },
   {
-    "text": "you",
-    "start": 25.78,
-    "end": 25.96,
+    "text": "deserve",
+    "start": 26.11,
+    "end": 26.22,
     "id": "w75"
   },
   {
-    "text": "and",
-    "start": 25.96,
-    "end": 26.14,
+    "text": "a",
+    "start": 26.22,
+    "end": 26.28,
     "id": "w76"
   },
   {
-    "text": "I'll",
-    "start": 26.14,
-    "end": 26.34,
+    "text": "slot,",
+    "start": 26.28,
+    "end": 26.64,
     "id": "w77"
   },
   {
-    "text": "reserve",
-    "start": 26.69,
-    "end": 26.8,
+    "text": "it",
+    "start": 26.64,
+    "end": 26.76,
     "id": "w78"
   },
   {
-    "text": "a",
-    "start": 26.8,
-    "end": 26.86,
+    "text": "would",
+    "start": 26.76,
+    "end": 27.06,
     "id": "w79"
   },
   {
-    "text": "slot,",
-    "start": 26.86,
-    "end": 27.22,
+    "text": "be",
+    "start": 27.06,
+    "end": 27.18,
     "id": "w80"
   },
   {
-    "text": "it",
-    "start": 27.22,
-    "end": 27.34,
+    "text": "great",
+    "start": 27.18,
+    "end": 27.48,
     "id": "w81"
   },
   {
-    "text": "would",
-    "start": 27.34,
-    "end": 27.64,
+    "text": "to",
+    "start": 27.48,
+    "end": 27.6,
     "id": "w82"
   },
   {
-    "text": "be",
-    "start": 27.64,
-    "end": 27.76,
+    "text": "catch",
+    "start": 27.6,
+    "end": 27.92,
     "id": "w83"
   },
   {
-    "text": "great",
-    "start": 27.76,
-    "end": 28.06,
+    "text": "up",
+    "start": 27.92,
+    "end": 28.03,
     "id": "w84"
   },
   {
-    "text": "to",
-    "start": 28.06,
-    "end": 28.18,
+    "text": "with",
+    "start": 28.03,
+    "end": 28.28,
     "id": "w85"
   },
   {
-    "text": "catch",
-    "start": 28.18,
-    "end": 28.37,
+    "text": "you.",
+    "start": 28.28,
+    "end": 28.44,
     "id": "w86"
-  },
-  {
-    "text": "up",
-    "start": 28.86,
-    "end": 29.06,
-    "id": "w87"
-  },
-  {
-    "text": "with",
-    "start": 29.06,
-    "end": 30.17,
-    "id": "w88"
-  },
-  {
-    "text": "you",
-    "start": 30.17,
-    "end": 31.02,
-    "id": "w89"
   }
 ]
