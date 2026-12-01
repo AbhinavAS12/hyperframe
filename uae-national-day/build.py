@@ -36,8 +36,8 @@ SHOTS = [
     ("c01-wide", 5, 4, "push", "50% 40%"),
     ("c02-cake", 5, 4, "pull", "50% 55%"),
     # alternate: a reaction after taking the cake, then someone taking one
-    ("r-cream-react", 3, 3, "push", "50% 35%"),
-    ("c05-pink-take", 3, 2, "pull", "50% 60%"),
+    ("c03-cream-pick", 3, 2, "push", "50% 40%"),  # reaching in, mouth closed
+    ("c05-pink-take", 3, 3, "pull", "50% 60%"),
     ("r-beard-react", 3, 2, "punch", "55% 30%"),
     ("c06-maroon-take", 3, 3, "push", "50% 55%"),
     ("r-brown-react", 2, 2, "pull", "50% 35%"),
