@@ -1,5 +1,5 @@
 <html
-  data-composition-variables='[{"id":"arabic","type":"string","label":"Arabic line","default":"عيد الاتحاد ٥٥"},{"id":"english","type":"string","label":"English line","default":"Happy UAE National Day"},{"id":"brand","type":"string","label":"Sign-off","default":"Allegiance Real Estate"}]'
+  data-composition-variables='[{"id":"arabic","type":"string","label":"Arabic line","default":"عيد الاتحاد ٥٥"},{"id":"english","type":"string","label":"English line","default":"Happy UAE National Day"}]'
 >
   <template>
     <style>
@@ -76,19 +76,10 @@
         letter-spacing: 0.01em;
         text-transform: uppercase;
       }
-      #ec-brand {
-        margin-top: 16px;
-        font-family: "Montserrat", sans-serif;
-        font-weight: 400;
-        font-size: 28px;
-        letter-spacing: 0.22em;
-        text-transform: uppercase;
-        color: rgba(255, 255, 255, 0.86);
-      }
     </style>
     <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920">
-      <div id="ec-scrim" class="clip" data-start="0" data-duration="4.79"></div>
-      <div id="ec-block" class="clip" data-start="0" data-duration="4.79">
+      <div id="ec-scrim" class="clip" data-start="0" data-duration="2.47"></div>
+      <div id="ec-block" class="clip" data-start="0" data-duration="2.47">
         <div id="ec-flag">
           <div class="red"></div>
           <div class="bands">
@@ -99,7 +90,6 @@
         </div>
         <div id="ec-ar" data-var-text="arabic">عيد الاتحاد ٥٥</div>
         <div id="ec-en" data-var-text="english">Happy UAE National Day</div>
-        <div id="ec-brand" data-var-text="brand">Allegiance Real Estate</div>
       </div>
     </div>
     <script>
@@ -110,26 +100,20 @@
         "#ec-flag",
         { clipPath: "inset(0 100% 0 0)" },
         { clipPath: "inset(0 0% 0 0)", duration: 0.45, ease: "expo.out" },
-        0.12,
+        0.05,
       );
-      // Arabic line blurs in whole; English line goes from grey to ink; sign-off per letter feel.
+      // Arabic line, then the English line, each blurring in whole.
       tl.fromTo(
         "#ec-ar",
         { opacity: 0, filter: "blur(10px)" },
         { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" },
-        0.3,
+        0.1,
       );
       tl.fromTo(
         "#ec-en",
         { opacity: 0, filter: "blur(6px)" },
         { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" },
-        0.81,
-      );
-      tl.fromTo(
-        "#ec-brand",
-        { opacity: 0, filter: "blur(6px)" },
-        { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" },
-        1.32,
+        0.28,
       );
       window.__timelines["endcard"] = tl;
     </script>
