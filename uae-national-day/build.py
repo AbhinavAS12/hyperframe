@@ -35,22 +35,28 @@ MUSIC = {
 SHOTS = [
     ("c01-wide", 5, 4, "push", "50% 40%"),
     ("c02-cake", 5, 4, "pull", "50% 55%"),
-    ("c03-cream-take", 4, 3, "punch", "45% 60%"),
-    ("c04-beard-take", 3, 3, "push", "50% 60%"),
+    # alternate: a reaction after taking the cake, then someone taking one
+    ("r-cream-react", 3, 3, "push", "50% 35%"),
     ("c05-pink-take", 3, 2, "pull", "50% 60%"),
-    ("c06-maroon-take", 3, 3, "punch", "50% 55%"),
-    ("c07-black-take", 3, 3, "push", "55% 55%"),
-    ("c08-navy-take", 3, 3, "pull", "45% 55%"),
+    ("r-beard-react", 3, 2, "punch", "55% 30%"),
+    ("c06-maroon-take", 3, 3, "push", "50% 55%"),
+    ("r-brown-react", 2, 2, "pull", "50% 35%"),
     ("c09-hijab-take", 2, 2, "push", "40% 55%"),
-    ("c10-white-take", 3, 2, "punch", "50% 55%"),
-    ("c11-shirt-take", 3, 3, "pull", "50% 45%"),
-    ("c12-beige-take", 3, 3, "push", "50% 60%"),
-    ("c13-floral-take", 3, 2, "punch", "50% 55%"),
+    ("r-burgundy-react", 3, 3, "punch", "50% 35%"),
+    ("c10-white-take", 3, 2, "pull", "50% 55%"),
+    ("r-glasses-react", 2, 2, "push", "45% 30%"),
+    ("c08-navy-take", 3, 3, "pull", "45% 55%"),
+    ("r-shirt-react", 3, 2, "punch", "50% 35%"),
+    ("c13-floral-take", 3, 2, "push", "50% 55%"),
     ("c14-floral-smile", 5, 4, "push", "50% 32%"),
 ]
-CLIP_LEN = {"c01-wide": 2.36}  # shorter than its slot: slowed with data-playback-rate
+import subprocess
+def clip_len(name):  # a clip shorter than its slot is slowed with data-playback-rate
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                          f"assets/clips/{name}.mp4"], capture_output=True, text=True).stdout
+    return float(out)
 OUTRO = 5.17
-ZOOM_THROUGH_AFTER = {"c01-wide", "c03-cream-take", "c08-navy-take"}
+ZOOM_THROUGH_AFTER = {"c01-wide", "c06-maroon-take", "c10-white-take"}
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--music", choices=MUSIC, default="khaleeji")
@@ -73,8 +79,9 @@ videos, cams = [], []
 for i, (s, start, dur) in enumerate(cuts, 1):
     name, *_, origin = s
     rate = ""
-    if name in CLIP_LEN and CLIP_LEN[name] < dur + 0.02:
-        rate = f' data-playback-rate="{max(0.8, round((CLIP_LEN[name] - 0.03) / dur, 3))}"'
+    L = clip_len(name)
+    if L < dur + 0.02:
+        rate = f' data-playback-rate="{max(0.8, round((L - 0.03) / dur, 3))}"'
     videos.append(
         f'      <div id="cam{i:02d}" class="cam" style="z-index: {i}; transform-origin: {origin}">'
         f'<video id="v{i:02d}" class="clip" src="assets/clips/{name}.mp4" data-start="{start}" '
