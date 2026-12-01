@@ -1,0 +1,163 @@
+<!doctype html>
+<html
+  lang="en"
+  data-resolution="portrait"
+  data-composition-variables='[{"id":"accent","type":"color","label":"Accent (UAE red)","default":"#ce1126"}]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0b0b0c;
+        --accent: #ce1126;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      /* One untimed zoom wrapper per shot; the <video> inside it is the timed clip. */
+      .cam {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        transform-origin: 50% 40%;
+      }
+      .cam video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      #flash {
+        position: absolute;
+        inset: 0;
+        background: #fff;
+        opacity: 0;
+        z-index: 40;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="30"
+      data-width="1080"
+      data-height="1920"
+    >
+      <!-- Opening: Allegiance wall + cake, then the cake close-up -->
+      <div id="cam01" class="cam" style="z-index: 1"><video id="v01" class="clip" src="assets/clips/s01-wide.mp4" data-start="0" data-duration="2.58" data-track-index="0" muted playsinline></video></div>
+      <div id="cam02" class="cam" style="z-index: 2; transform-origin: 50% 55%"><video id="v02" class="clip" src="assets/clips/s02-cake.mp4" data-start="2.58" data-duration="2.54" data-track-index="0" muted playsinline></video></div>
+      <!-- Reactions, cut on the 118 BPM beat grid -->
+      <div id="cam03" class="cam" style="z-index: 3"><video id="v03" class="clip" src="assets/clips/s03-brown.mp4" data-start="5.12" data-duration="1.01" data-track-index="0" muted playsinline></video></div>
+      <div id="cam04" class="cam" style="z-index: 4"><video id="v04" class="clip" src="assets/clips/s04-cream.mp4" data-start="6.13" data-duration="2.05" data-track-index="0" muted playsinline></video></div>
+      <div id="cam05" class="cam" style="z-index: 5; transform-origin: 60% 35%"><video id="v05" class="clip" src="assets/clips/s05-beard.mp4" data-start="8.18" data-duration="1.52" data-track-index="0" muted playsinline></video></div>
+      <div id="cam06" class="cam" style="z-index: 6"><video id="v06" class="clip" src="assets/clips/s06-glasses.mp4" data-start="9.7" data-duration="1.01" data-track-index="0" muted playsinline></video></div>
+      <div id="cam07" class="cam" style="z-index: 7"><video id="v07" class="clip" src="assets/clips/s07-pink.mp4" data-start="10.71" data-duration="1.52" data-track-index="0" muted playsinline></video></div>
+      <div id="cam08" class="cam" style="z-index: 8; transform-origin: 50% 35%"><video id="v08" class="clip" src="assets/clips/s08-maroon.mp4" data-start="12.23" data-duration="1.54" data-track-index="0" muted playsinline></video></div>
+      <div id="cam09" class="cam" style="z-index: 9; transform-origin: 55% 35%"><video id="v09" class="clip" src="assets/clips/s09-black.mp4" data-start="13.77" data-duration="1.52" data-track-index="0" muted playsinline></video></div>
+      <div id="cam10" class="cam" style="z-index: 10"><video id="v10" class="clip" src="assets/clips/s10-navy.mp4" data-start="15.29" data-duration="1.01" data-track-index="0" muted playsinline></video></div>
+      <div id="cam11" class="cam" style="z-index: 11; transform-origin: 40% 35%"><video id="v11" class="clip" src="assets/clips/s11-hijab.mp4" data-start="16.3" data-duration="1.54" data-track-index="0" muted playsinline></video></div>
+      <div id="cam12" class="cam" style="z-index: 12"><video id="v12" class="clip" src="assets/clips/s12-burgundy.mp4" data-start="17.84" data-duration="1.52" data-track-index="0" muted playsinline></video></div>
+      <div id="cam13" class="cam" style="z-index: 13; transform-origin: 55% 35%"><video id="v13" class="clip" src="assets/clips/s13-white.mp4" data-start="19.36" data-duration="1.53" data-track-index="0" muted playsinline></video></div>
+      <div id="cam14" class="cam" style="z-index: 14; transform-origin: 50% 35%"><video id="v14" class="clip" src="assets/clips/s14-shirt.mp4" data-start="20.89" data-duration="1.52" data-track-index="0" muted playsinline></video></div>
+      <div id="cam15" class="cam" style="z-index: 15; transform-origin: 50% 35%"><video id="v15" class="clip" src="assets/clips/s15-beige.mp4" data-start="22.41" data-duration="2.02" data-track-index="0" muted playsinline></video></div>
+      <!-- Final smile under the end card -->
+      <div id="cam16" class="cam" style="z-index: 16; transform-origin: 50% 32%"><video id="v16" class="clip" src="assets/clips/s16-floral.mp4" data-start="24.43" data-duration="5.57" data-track-index="0" muted playsinline></video></div>
+
+      <!-- Beat flashes on the two big moments -->
+      <div id="flash"></div>
+
+      <!-- End card -->
+      <div
+        id="endcard"
+        data-composition-id="endcard"
+        data-composition-src="compositions/endcard.html"
+        data-start="25.21"
+        data-duration="4.79"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="position: absolute; inset: 0; z-index: 50"
+      ></div>
+
+      <!-- Music: festive Khaleeji instrumental, 118 BPM -->
+      <audio id="music" src="assets/music/khaleeji-a.mp3" data-start="0" data-duration="30" data-track-index="2" data-volume="0.9" data-fade-out="1.2"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // Camera per shot: [wrapper, start, dur, from-scale, to-scale, ease, punch-in beat (film s) or null]
+      // Slow pushes, pull-outs and beat punch-ins alternate so no two neighbours move alike.
+      const shots = [
+        ["#cam01", 0.0, 2.58, 1.0, 1.1, "power1.inOut", null],
+        ["#cam02", 2.58, 2.54, 1.22, 1.0, "expo.out", null],
+        ["#cam03", 5.12, 1.01, 1.04, 1.14, "power1.inOut", null],
+        ["#cam04", 6.13, 2.05, 1.0, 1.0, "none", 7.16],
+        ["#cam05", 8.18, 1.52, 1.2, 1.05, "power2.out", null],
+        ["#cam06", 9.7, 1.01, 1.04, 1.16, "power1.inOut", null],
+        ["#cam07", 10.71, 1.52, 1.0, 1.0, "none", 11.22],
+        ["#cam08", 12.23, 1.54, 1.04, 1.16, "power1.inOut", null],
+        ["#cam09", 13.77, 1.52, 1.22, 1.04, "power2.out", null],
+        ["#cam10", 15.29, 1.01, 1.0, 1.0, "none", 15.79],
+        ["#cam11", 16.3, 1.54, 1.25, 1.04, "expo.out", null],
+        ["#cam12", 17.84, 1.52, 1.04, 1.16, "power1.inOut", null],
+        ["#cam13", 19.36, 1.53, 1.0, 1.0, "none", 19.86],
+        ["#cam14", 20.89, 1.52, 1.2, 1.04, "power2.out", null],
+        ["#cam15", 22.41, 2.02, 1.0, 1.0, "none", 23.43],
+        ["#cam16", 24.43, 5.57, 1.0, 1.12, "power1.inOut", null],
+      ];
+
+      shots.forEach(([sel, start, dur, s0, s1, ease, punch]) => {
+        if (punch === null) {
+          tl.fromTo(sel, { scale: s0 }, { scale: s1, duration: dur, ease }, start);
+        } else {
+          // Hold wide, then an optical punch-in that lands on the beat and holds.
+          tl.fromTo(sel, { scale: 1.02 }, { scale: 1.04, duration: punch - start - 0.06, ease: "none" }, start);
+          tl.to(sel, { scale: 1.2, duration: 0.16, ease: "expo.out" }, punch - 0.06);
+        }
+      });
+
+      // Zoom-through transitions: the outgoing shot accelerates in, the next lands from large.
+      const zoomOut = [
+        ["#cam01", 2.58],
+        ["#cam04", 8.18],
+        ["#cam10", 16.3],
+        ["#cam15", 24.43],
+      ];
+      zoomOut.forEach(([sel, cut]) => {
+        tl.to(sel, { scale: "+=0.3", duration: 0.16, ease: "power3.in" }, cut - 0.16);
+      });
+
+      // White flash on the cake reveal and on the music's lift.
+      tl.fromTo("#flash", { opacity: 0 }, { opacity: 0.55, duration: 0.05, ease: "none" }, 2.53);
+      tl.to("#flash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 2.58);
+      tl.to("#flash", { opacity: 0.55, duration: 0.05, ease: "none" }, 16.25);
+      tl.to("#flash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 16.3);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
