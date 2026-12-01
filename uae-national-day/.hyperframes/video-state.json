@@ -838,5 +838,16 @@
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "c2f40d5c-c538-4a03-9052-0179fdb14f53",
+      "completedAt": 1796134092411,
+      "output": "/home/user/hyperframe/uae-national-day/renders/uae-national-day-allegiance.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
 }
