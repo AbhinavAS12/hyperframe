@@ -28,9 +28,9 @@ GROUPS = [
     (19.20, 20.95, [("s", "and what to expect in", 19.20), ("gg", "2027", 20.03)]),
     (21.00, 22.95, [("s", "whether it makes sense", 21.00), ("b", "to exit", 22.24)]),
     (22.95, 24.46, [("si", "or", 23.06), ("ey", "double down.", 23.52)]),
-    (24.46, 26.10, [("s", "Let me know", 24.46), ("ec", "what time suits you", 25.00)]),
-    (26.10, 27.22, [("s", "and I'll", 26.10), ("ey", "reserve a slot", 26.69)]),
-    (27.22, 29.40, [("s", "it would be great to", 27.22), ("ec", "catch up with you!", 28.06)]),
+    (24.46, 26.10, [("s", "Let me know", 24.46), ("ec", "what time suits you", 25.00)], "hip"),
+    (26.10, 27.22, [("s", "and I'll", 26.10), ("ey", "reserve a slot", 26.69)], "hip"),
+    (27.22, 29.40, [("s", "it would be great to", 27.22), ("ec", "catch up with you!", 28.06)], "hip"),
 ]
 
 # "Ritz-Carlton" (source 2.70-3.2667 s) was cut out of the footage, so every
@@ -77,7 +77,7 @@ DURATION = round(29.466667 - (CUT_OUT - CUT_IN), 2)
 
 groups_html, lines_js = [], []
 for gi, (start, end, lines, *opt) in enumerate(GROUPS):
-    mid = " mid" if opt and opt[0] == "mid" else ""
+    mid = f" {opt[0]}" if opt else ""
     rows = []
     for li, (style, text, t) in enumerate(lines):
         lid = f"c{gi}-{li}"
@@ -100,6 +100,8 @@ doc = f"""<template>
       text-align: center; overflow: visible; padding-right: 36px;
       filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.55)) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6));
     }}
+    /* last shot (standing by the awards): sit the captions at hip height */
+    .cg-in.hip {{ bottom: 810px; }}
     .cg-in.mid {{ top: 0; bottom: 0; justify-content: center; }}
     .ln {{ display: block; white-space: nowrap; line-height: 0.98; color: #ffffff; }}
     .ln span {{ display: inline-block; }}
