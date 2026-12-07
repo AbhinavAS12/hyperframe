@@ -44,14 +44,35 @@ GROUPS = [
 OPTIONS = {
     "a": dict(cut=(2.70, 3.266667), footage="assets/video/roadshow-edit.mp4"),
     "b": dict(cut=(2.70, 3.466667), footage="assets/video/roadshow-edit-b.mp4"),
+    # c: the supplied ElevenLabs voiceover ("I will be in ITC Windsor, Bengaluru
+    #    on 19th and 20th December") replaces source 2.0667-5.9667 s and runs
+    #    2.0667-6.5 s on the new timeline, so later times move 0.5333 s later.
+    "c": dict(insert=(2.066667, 5.966667, 6.5), footage="assets/video/roadshow-edit-c.mp4"),
 }
+VO_GROUPS = [  # option c, already in new-timeline seconds
+    (2.07, 4.17, [("s", "I will be in", 2.09), ("gc", "ITC Windsor", 2.66), ("gg", "BENGALURU", 3.52)], "mid"),
+    (4.17, 6.50, [("s", "on", 4.18), ("gg", "19th & 20th", 4.36), ("ec", "December", 5.70)], "mid"),
+]
 OPTION = sys.argv[1] if len(sys.argv) > 1 else "b"
-CUT_IN, CUT_OUT = OPTIONS[OPTION]["cut"]
-def shift(t):
-    if t >= CUT_OUT:
-        return t - (CUT_OUT - CUT_IN)
-    return CUT_IN if t >= CUT_IN else t
+if "insert" in OPTIONS[OPTION]:
+    INS_AT, SRC_RESUME, NEW_RESUME = OPTIONS[OPTION]["insert"]
+    CUT_IN, CUT_OUT = INS_AT, INS_AT - (NEW_RESUME - INS_AT) + (SRC_RESUME - INS_AT)
+    def shift(t):
+        if t >= SRC_RESUME:
+            return t + (NEW_RESUME - SRC_RESUME)
+        return INS_AT if t >= INS_AT else t
+else:
+    CUT_IN, CUT_OUT = OPTIONS[OPTION]["cut"]
+    def shift(t):
+        if t >= CUT_OUT:
+            return t - (CUT_OUT - CUT_IN)
+        return CUT_IN if t >= CUT_IN else t
 GROUPS = [(shift(s0), shift(e0), [(st, tx, shift(t)) for st, tx, t in ln], *o) for s0, e0, ln, *o in GROUPS]
+if OPTION == "c":
+    GROUPS[2:4] = VO_GROUPS
+    # "from" now follows the voiceover directly (new 6.61 s): open that group as the voiceover ends.
+    s4, e4, l4, *o4 = GROUPS[4]
+    GROUPS[4] = (6.52, e4, [(l4[0][0], l4[0][1], 6.55)] + l4[1:], *o4)
 DURATION = round(29.466667 - (CUT_OUT - CUT_IN), 2)
 
 groups_html, lines_js = [], []
@@ -152,7 +173,10 @@ print("wrote", out, len(GROUPS), "groups")
 # Keep index.html in step with the chosen edit.
 idx = pathlib.Path(__file__).resolve().parent.parent / "index.html"
 h = idx.read_text()
-bng_end = GROUPS[2][1]
+# The city/hotel cutaway: Bangalore aerial for a/b, the ITC Windsor clip for c.
+bng_end = NEW_RESUME if OPTION == "c" else GROUPS[2][1]
+cover_src = "assets/video/hotel-broll.mp4" if OPTION == "c" else "assets/video/bangalore-broll.mp4"
+h = re.sub(r'(id="bangalore"[\s\S]*?src=")[^"]+', lambda m: m.group(1) + cover_src, h)
 h = re.sub(r'src="assets/video/roadshow-edit[^"]*"', f'src="{OPTIONS[OPTION]["footage"]}"', h)
 h = re.sub(r'data-duration="2[89]\.\d+"', f'data-duration="{DURATION:.2f}"', h)
 h = re.sub(r'(id="bangalore"[\s\S]*?data-duration=")[\d.]+', lambda m: m.group(1) + f"{bng_end - 2.05:.2f}", h)
