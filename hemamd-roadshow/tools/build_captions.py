@@ -175,7 +175,7 @@ idx = pathlib.Path(__file__).resolve().parent.parent / "index.html"
 h = idx.read_text()
 # The city/hotel cutaway: Bangalore aerial for a/b, the ITC Windsor clip for c.
 bng_end = NEW_RESUME if OPTION == "c" else GROUPS[2][1]
-cover_src = "assets/video/hotel-broll.mp4" if OPTION == "c" else "assets/video/bangalore-broll.mp4"
+cover_src = "assets/video/bangalore-broll-long.mp4" if OPTION == "c" else "assets/video/bangalore-broll.mp4"
 h = re.sub(r'(id="bangalore"[\s\S]*?src=")[^"]+', lambda m: m.group(1) + cover_src, h)
 h = re.sub(r'src="assets/video/roadshow-edit[^"]*"', f'src="{OPTIONS[OPTION]["footage"]}"', h)
 h = re.sub(r'data-duration="2[89]\.\d+"', f'data-duration="{DURATION:.2f}"', h)
