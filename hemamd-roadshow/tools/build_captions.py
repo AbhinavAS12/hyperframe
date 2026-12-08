@@ -171,7 +171,7 @@ SQUARE = len(sys.argv) > 2 and sys.argv[2] == "square"
 if SQUARE:
     # 1080x1080 cut: same captions, placed for the square frame (see ../hemamd-roadshow-square).
     doc = doc.replace('data-height="1920"', 'data-height="1080"')
-    doc = doc.replace("bottom: 690px;", "bottom: 110px;").replace(".cg-in.hip {{ bottom: 810px; }}".replace("{{", "{").replace("}}", "}"), ".cg-in.hip { bottom: 130px; }")
+    doc = doc.replace("bottom: 690px;", "bottom: 326px;").replace(".cg-in.hip {{ bottom: 810px; }}".replace("{{", "{").replace("}}", "}"), ".cg-in.hip { bottom: 346px; }")
     # Smaller type for the square frame: every caption size x TEXT_SCALE.
     TEXT_SCALE = 0.8
     doc = re.sub(r"font-size: (\d+)px", lambda m: f"font-size: {round(int(m.group(1)) * TEXT_SCALE)}px", doc)
