@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "historyId": "125a65e1-353d-4c6a-84ee-ef0d45db144c",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/root/.cache/hyperframes/history/125a65e1-353d-4c6a-84ee-ef0d45db144c/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "de98f0a39d8c6fbfcca07f1025f4bfd9dddfd40c5ef87a6d940048fc1bcff4c6",
+      "content": "/root/.cache/hyperframes/history/125a65e1-353d-4c6a-84ee-ef0d45db144c/blobs/de/de98f0a39d8c6fbfcca07f1025f4bfd9dddfd40c5ef87a6d940048fc1bcff4c6"
+    },
+    "meta.json": {
+      "hash": "ccee695128771f8c90a0d29037a9fec28d7c45874b20d786ee1706533f72492b",
+      "content": "/root/.cache/hyperframes/history/125a65e1-353d-4c6a-84ee-ef0d45db144c/blobs/cc/ccee695128771f8c90a0d29037a9fec28d7c45874b20d786ee1706533f72492b"
+    },
+    "package.json": {
+      "hash": "8cdc20ebd8a9648f6595519e4e21ded9332f4570b9fb8845615850babca1e5ee",
+      "content": "/root/.cache/hyperframes/history/125a65e1-353d-4c6a-84ee-ef0d45db144c/blobs/8c/8cdc20ebd8a9648f6595519e4e21ded9332f4570b9fb8845615850babca1e5ee"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "3ff9d0d5-d2ae-43c9-9c40-05a0e1e2ec85"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "3ff9d0d5-d2ae-43c9-9c40-05a0e1e2ec85",
+        "scope": "project",
+        "report": "/home/user/hyperframe/hemamd-roadshow-nocaptions/.hyperframes/artifacts/checks/3ff9d0d5-d2ae-43c9-9c40-05a0e1e2ec85.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796746524847,
+        "contentHash": "dc0bcecc4006eaa28d0361a736e253674a3d3695fcffcc0dc73ff2de53ce3b2b",
+        "revision": null,
+        "inputFingerprint": "47158018f558fe8e763323b377e30cbf5b418729e2943c4ca8d6be083c93ba8f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "b9f99a79-e739-4470-ae73-e63faededf05-5"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "b9f99a79-e739-4470-ae73-e63faededf05-0",
+        "image": "/home/user/hyperframe/hemamd-roadshow-nocaptions/.hyperframes/artifacts/snapshots/519f00c8-8247-42f2-8e09-2d9151979e02/frame-00-at-1s.png",
+        "time": 1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796746534338,
+        "contentHash": "bd93cfeebd6ca6aa8879b4c39b5a74165345034d2069aef83b7b7ff62b185c18",
+        "revision": null,
+        "inputFingerprint": "47158018f558fe8e763323b377e30cbf5b418729e2943c4ca8d6be083c93ba8f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "b9f99a79-e739-4470-ae73-e63faededf05-1",
+        "image": "/home/user/hyperframe/hemamd-roadshow-nocaptions/.hyperframes/artifacts/snapshots/519f00c8-8247-42f2-8e09-2d9151979e02/frame-01-at-3.5s.png",
+        "time": 3.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796746534338,
+        "contentHash": "3bbea4e27c9f603c2c8c7f2814ae9df8bdc5e75cd5d06b46380832b502cb124c",
+        "revision": null,
+        "inputFingerprint": "47158018f558fe8e763323b377e30cbf5b418729e2943c4ca8d6be083c93ba8f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "b9f99a79-e739-4470-ae73-e63faededf05-2",
+        "image": "/home/user/hyperframe/hemamd-roadshow-nocaptions/.hyperframes/artifacts/snapshots/519f00c8-8247-42f2-8e09-2d9151979e02/frame-02-at-13s.png",
+        "time": 13,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796746534338,
+        "contentHash": "94e65175ce05de789512d4704265a283be6f25171b01ac2953527f3af03e1f1b",
+        "revision": null,
+        "inputFingerprint": "47158018f558fe8e763323b377e30cbf5b418729e2943c4ca8d6be083c93ba8f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "b9f99a79-e739-4470-ae73-e63faededf05-3",
+        "image": "/home/user/hyperframe/hemamd-roadshow-nocaptions/.hyperframes/artifacts/snapshots/519f00c8-8247-42f2-8e09-2d9151979e02/frame-03-at-18s.png",
+        "time": 18,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796746534338,
+        "contentHash": "6554841e9478d052822eebcee8b1230d3b0ddb12c9733c849f728e509e5734dd",
+        "revision": null,
+        "inputFingerprint": "47158018f558fe8e763323b377e30cbf5b418729e2943c4ca8d6be083c93ba8f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "b9f99a79-e739-4470-ae73-e63faededf05-4",
+        "image": "/home/user/hyperframe/hemamd-roadshow-nocaptions/.hyperframes/artifacts/snapshots/519f00c8-8247-42f2-8e09-2d9151979e02/frame-04-at-29s.png",
+        "time": 29,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796746534338,
+        "contentHash": "70ead213fe711a1dc690ba1ad152d9d8e2fb54afe28baad5dccb92db5ea643bd",
+        "revision": null,
+        "inputFingerprint": "47158018f558fe8e763323b377e30cbf5b418729e2943c4ca8d6be083c93ba8f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "b9f99a79-e739-4470-ae73-e63faededf05-5",
+        "image": "/home/user/hyperframe/hemamd-roadshow-nocaptions/.hyperframes/artifacts/snapshots/519f00c8-8247-42f2-8e09-2d9151979e02/frame-05-at-29.75s.png",
+        "time": 29.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796746534338,
+        "contentHash": "410ce2f4b33bcbd1c8ad02b1fd97f051d8c0f3e713b24e3756915e2fc1f4122b",
+        "revision": null,
+        "inputFingerprint": "47158018f558fe8e763323b377e30cbf5b418729e2943c4ca8d6be083c93ba8f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "342b6019-50d4-4c8e-9a58-a04bb9f0ef90",
+      "completedAt": 1796746675906,
+      "output": "/home/user/hyperframe/hemamd-roadshow-nocaptions/renders/hemanth-bengaluru-roadshow-option-c-no-captions.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
