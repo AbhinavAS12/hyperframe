@@ -167,10 +167,19 @@ doc = f"""<template>
   </script>
 </template>
 """
-out = pathlib.Path(__file__).resolve().parent.parent / "compositions" / "captions.html"
-out.parent.mkdir(exist_ok=True)
+SQUARE = len(sys.argv) > 2 and sys.argv[2] == "square"
+if SQUARE:
+    # 1080x1080 cut: same captions, placed for the square frame (see ../hemamd-roadshow-square).
+    doc = doc.replace('data-height="1920"', 'data-height="1080"')
+    doc = doc.replace("bottom: 690px;", "bottom: 110px;").replace(".cg-in.hip {{ bottom: 810px; }}".replace("{{", "{").replace("}}", "}"), ".cg-in.hip { bottom: 130px; }")
+    out = pathlib.Path(__file__).resolve().parent.parent.parent / "hemamd-roadshow-square" / "compositions" / "captions.html"
+else:
+    out = pathlib.Path(__file__).resolve().parent.parent / "compositions" / "captions.html"
+out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(doc)
 print("wrote", out, len(GROUPS), "groups")
+if SQUARE:
+    sys.exit(0)
 
 # Keep index.html in step with the chosen edit.
 idx = pathlib.Path(__file__).resolve().parent.parent / "index.html"
