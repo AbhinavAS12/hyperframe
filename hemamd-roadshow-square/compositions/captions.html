@@ -13,16 +13,16 @@
     .cg-in.mid { top: 0; bottom: 0; justify-content: center; }
     .ln { display: block; white-space: nowrap; line-height: 0.98; color: #ffffff; }
     .ln span { display: inline-block; }
-    .s  { font-family: "Montserrat"; font-weight: 700; font-size: 50px; letter-spacing: -0.01em; margin-bottom: 4px; }
-    .si { font-family: "Montserrat"; font-weight: 600; font-style: italic; font-size: 50px; margin-bottom: 4px; }
-    .b  { font-family: "Montserrat"; font-weight: 800; font-size: 100px; letter-spacing: -0.02em; }
-    .ec, .ey { font-family: "Playfair Display"; font-weight: 800; font-style: italic; font-size: 112px; letter-spacing: -0.01em; line-height: 1.02; }
+    .s  { font-family: "Montserrat"; font-weight: 700; font-size: 40px; letter-spacing: -0.01em; margin-bottom: 4px; }
+    .si { font-family: "Montserrat"; font-weight: 600; font-style: italic; font-size: 40px; margin-bottom: 4px; }
+    .b  { font-family: "Montserrat"; font-weight: 800; font-size: 80px; letter-spacing: -0.02em; }
+    .ec, .ey { font-family: "Playfair Display"; font-weight: 800; font-style: italic; font-size: 90px; letter-spacing: -0.01em; line-height: 1.02; }
     .ec, .ey { margin-top: 8px; }
     .b, .gc, .gg { margin-top: 4px; }
     .ec { color: #2ef3f0; }
     .ey { color: #f0f53a; }
-    .gc { font-family: "Montserrat"; font-weight: 900; font-size: 128px; letter-spacing: -0.03em; color: #2ef3f0; }
-    .gg { font-family: "Montserrat"; font-weight: 900; font-size: 126px; letter-spacing: -0.03em; }
+    .gc { font-family: "Montserrat"; font-weight: 900; font-size: 102px; letter-spacing: -0.03em; color: #2ef3f0; }
+    .gg { font-family: "Montserrat"; font-weight: 900; font-size: 101px; letter-spacing: -0.03em; }
     .gg span {
       background: linear-gradient(90deg, #f7a42b 0%, #f4c928 45%, #e9f43a 100%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -205,16 +205,16 @@
     ["c17-1", "ec", 0.84],
     ];
     const FONT = {
-      s: ["Montserrat", 700, 50], si: ["Montserrat", 600, 50], b: ["Montserrat", 800, 100],
-      ec: ["Playfair Display", 800, 112], ey: ["Playfair Display", 800, 112],
-      gc: ["Montserrat", 900, 128], gg: ["Montserrat", 900, 126],
+      s: ["Montserrat", 700, 40], si: ["Montserrat", 600, 40], b: ["Montserrat", 800, 80],
+      ec: ["Playfair Display", 800, 90], ey: ["Playfair Display", 800, 90],
+      gc: ["Montserrat", 900, 102], gg: ["Montserrat", 900, 101],
     };
     const hf = window.__hyperframes;
     LINES.forEach(([id, style]) => {
       const el = document.getElementById(id);
       const [fontFamily, fontWeight, base] = FONT[style];
       if (hf && hf.fitTextFontSize) {
-        const r = hf.fitTextFontSize(el.textContent, { fontFamily, fontWeight, maxWidth: 780, baseFontSize: base, minFontSize: 40, step: 2 });
+        const r = hf.fitTextFontSize(el.textContent, { fontFamily, fontWeight, maxWidth: 780, baseFontSize: base, minFontSize: 32, step: 2 });
         el.style.fontSize = Math.min(base, r.fontSize) + "px";
       }
     });

@@ -172,6 +172,11 @@ if SQUARE:
     # 1080x1080 cut: same captions, placed for the square frame (see ../hemamd-roadshow-square).
     doc = doc.replace('data-height="1920"', 'data-height="1080"')
     doc = doc.replace("bottom: 690px;", "bottom: 110px;").replace(".cg-in.hip {{ bottom: 810px; }}".replace("{{", "{").replace("}}", "}"), ".cg-in.hip { bottom: 130px; }")
+    # Smaller type for the square frame: every caption size x TEXT_SCALE.
+    TEXT_SCALE = 0.8
+    doc = re.sub(r"font-size: (\d+)px", lambda m: f"font-size: {round(int(m.group(1)) * TEXT_SCALE)}px", doc)
+    doc = re.sub(r'(\["(?:Montserrat|Playfair Display)", \d+, )(\d+)\]', lambda m: f"{m.group(1)}{round(int(m.group(2)) * TEXT_SCALE)}]", doc)
+    doc = doc.replace("minFontSize: 40", "minFontSize: 32")
     out = pathlib.Path(__file__).resolve().parent.parent.parent / "hemamd-roadshow-square" / "compositions" / "captions.html"
 else:
     out = pathlib.Path(__file__).resolve().parent.parent / "compositions" / "captions.html"
