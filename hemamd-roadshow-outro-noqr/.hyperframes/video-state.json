@@ -198,5 +198,16 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "6c1c356d-4df0-4fbc-992a-1ec46e441b30",
+      "completedAt": 1797256494851,
+      "output": "/home/user/hyperframe/hemamd-roadshow-outro-noqr/renders/hemanth-bengaluru-roadshow-option-c-outro-no-qr.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
 }
