@@ -926,7 +926,6 @@
         {
           "id": "0584f5e4-8216-406f-8642-df413eabbbef",
           "scope": "project",
-          "report": "/home/user/hyperframe/hemamd-roadshow/.hyperframes/artifacts/checks/0584f5e4-8216-406f-8642-df413eabbbef.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -956,7 +955,9 @@
           "revision": "64ee7e6b-4105-4bd7-b8a1-d3f1f52f2fe7",
           "inputFingerprint": "fa033d338756098643d4901b345b69bb62976ba7b5c8058bc32c96caf50b291a",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "5bd543fc-87e0-42f5-afd9-745c3caa1303"
         }
       ],
       "3257d235-5ce0-488a-9270-139f80f69319": [
@@ -2715,15 +2716,15 @@
   },
   "renders": {
     "latest": {
-      "id": "3134d7f4-306f-402f-954b-fde51fc55c26",
-      "completedAt": 1796648932483,
-      "output": "/home/user/hyperframe/hemamd-roadshow/renders/hemanth-bengaluru-roadshow-option-c.mp4",
+      "id": "5bd543fc-87e0-42f5-afd9-745c3caa1303",
+      "completedAt": 1797255447383,
+      "output": "/home/user/hyperframe/hemamd-roadshow/renders/hemanth-bengaluru-roadshow-option-c-outro.mp4",
       "status": "completed",
-      "revision": "3257d235-5ce0-488a-9270-139f80f69319"
+      "revision": "ff0032b8-70af-48cd-a5bb-53ae6cbb1c09"
     },
     "retainedRevisions": [
-      "3257d235-5ce0-488a-9270-139f80f69319",
-      "64ee7e6b-4105-4bd7-b8a1-d3f1f52f2fe7"
+      "ff0032b8-70af-48cd-a5bb-53ae6cbb1c09",
+      "3257d235-5ce0-488a-9270-139f80f69319"
     ]
   },
   "pendingArtifactCleanup": []
