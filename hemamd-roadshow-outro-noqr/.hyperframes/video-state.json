@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "historyId": "fe90e654-4f38-481d-b9af-0c3b23c5c420",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "compositions/captions.html": {
+      "hash": "98d3d74fc530f27fc26f75451cb6cc49734d7aa604924d030b77721395357d33",
+      "content": "/root/.cache/hyperframes/history/fe90e654-4f38-481d-b9af-0c3b23c5c420/blobs/98/98d3d74fc530f27fc26f75451cb6cc49734d7aa604924d030b77721395357d33"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/root/.cache/hyperframes/history/fe90e654-4f38-481d-b9af-0c3b23c5c420/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "ff62b56d7a5777592b5d70e96435a872db07f0cc1e0c76604afaa093e51c93f5",
+      "content": "/root/.cache/hyperframes/history/fe90e654-4f38-481d-b9af-0c3b23c5c420/blobs/ff/ff62b56d7a5777592b5d70e96435a872db07f0cc1e0c76604afaa093e51c93f5"
+    },
+    "meta.json": {
+      "hash": "9588e99f3168b3e002ebd6f23279a299812ebbd5975d189e2bcfaf9fabe32020",
+      "content": "/root/.cache/hyperframes/history/fe90e654-4f38-481d-b9af-0c3b23c5c420/blobs/95/9588e99f3168b3e002ebd6f23279a299812ebbd5975d189e2bcfaf9fabe32020"
+    },
+    "package.json": {
+      "hash": "c4d707c27a4cafa51f1e6f121d5ce382fe14b0ae8072ef78024b00737633105b",
+      "content": "/root/.cache/hyperframes/history/fe90e654-4f38-481d-b9af-0c3b23c5c420/blobs/c4/c4d707c27a4cafa51f1e6f121d5ce382fe14b0ae8072ef78024b00737633105b"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "ce71191b-baa9-4c14-a5be-4b69d1ce3554"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "ce71191b-baa9-4c14-a5be-4b69d1ce3554",
+        "scope": "project",
+        "report": "/home/user/hyperframe/hemamd-roadshow-outro-noqr/.hyperframes/artifacts/checks/ce71191b-baa9-4c14-a5be-4b69d1ce3554.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797256269139,
+        "contentHash": "c5c0e1ccce0caae8a139cd655060a042b53bfe0ef3e1d630921d6df67ffc801e",
+        "revision": null,
+        "inputFingerprint": "9613860b67f75026734c802726d9b48a3efbe529342c7040ffc45592ddec3eb1",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "e05c4e68-c2a6-4711-94be-3eaad8970e3b-5"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "e05c4e68-c2a6-4711-94be-3eaad8970e3b-0",
+        "image": "/home/user/hyperframe/hemamd-roadshow-outro-noqr/.hyperframes/artifacts/snapshots/91612b61-a27a-46ec-a3ce-422c85754443/frame-00-at-29.8s.png",
+        "time": 29.8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797256279455,
+        "contentHash": "36c9bf0a01f171d5f05c9cc3d07ab6acd44f1e3af9825e8c701e3cefb72a2df8",
+        "revision": null,
+        "inputFingerprint": "9613860b67f75026734c802726d9b48a3efbe529342c7040ffc45592ddec3eb1",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "e05c4e68-c2a6-4711-94be-3eaad8970e3b-1",
+        "image": "/home/user/hyperframe/hemamd-roadshow-outro-noqr/.hyperframes/artifacts/snapshots/91612b61-a27a-46ec-a3ce-422c85754443/frame-01-at-30.8s.png",
+        "time": 30.8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797256279455,
+        "contentHash": "9589a80ea907b5beb499fc4f5613c8be18614d3c46cdd57d9819d37701620a63",
+        "revision": null,
+        "inputFingerprint": "9613860b67f75026734c802726d9b48a3efbe529342c7040ffc45592ddec3eb1",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "e05c4e68-c2a6-4711-94be-3eaad8970e3b-2",
+        "image": "/home/user/hyperframe/hemamd-roadshow-outro-noqr/.hyperframes/artifacts/snapshots/91612b61-a27a-46ec-a3ce-422c85754443/frame-02-at-32s.png",
+        "time": 32,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797256279455,
+        "contentHash": "a3526239cb5912c52647b61c18dfe7724e9b853aac24c9cf513c04ed01dae01a",
+        "revision": null,
+        "inputFingerprint": "9613860b67f75026734c802726d9b48a3efbe529342c7040ffc45592ddec3eb1",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "e05c4e68-c2a6-4711-94be-3eaad8970e3b-3",
+        "image": "/home/user/hyperframe/hemamd-roadshow-outro-noqr/.hyperframes/artifacts/snapshots/91612b61-a27a-46ec-a3ce-422c85754443/frame-03-at-34s.png",
+        "time": 34,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797256279455,
+        "contentHash": "b5dd0e1bb5eabe5fe14d736387ab5565e3ca9dd95d120742265b00df9145e239",
+        "revision": null,
+        "inputFingerprint": "9613860b67f75026734c802726d9b48a3efbe529342c7040ffc45592ddec3eb1",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "e05c4e68-c2a6-4711-94be-3eaad8970e3b-4",
+        "image": "/home/user/hyperframe/hemamd-roadshow-outro-noqr/.hyperframes/artifacts/snapshots/91612b61-a27a-46ec-a3ce-422c85754443/frame-04-at-35.1s.png",
+        "time": 35.1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797256279455,
+        "contentHash": "df7517fe565042c39555532198a2e7fa0e08b98a1cf0da0d3e9d680da6a49d50",
+        "revision": null,
+        "inputFingerprint": "9613860b67f75026734c802726d9b48a3efbe529342c7040ffc45592ddec3eb1",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "e05c4e68-c2a6-4711-94be-3eaad8970e3b-5",
+        "image": "/home/user/hyperframe/hemamd-roadshow-outro-noqr/.hyperframes/artifacts/snapshots/91612b61-a27a-46ec-a3ce-422c85754443/frame-05-at-34.91s.png",
+        "time": 34.91,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797256279455,
+        "contentHash": "3afde4d991bf90d691f30c9ee7b657db21fb97a9becf4a4c23e58ba345b897cc",
+        "revision": null,
+        "inputFingerprint": "9613860b67f75026734c802726d9b48a3efbe529342c7040ffc45592ddec3eb1",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}
